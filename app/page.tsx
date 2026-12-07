@@ -23,7 +23,7 @@ export default function Home() {
         <Experience />
         <Projects />
         {/* <Accomplishments /> */}
-        <Contact />
+        {/* <Contact /> */}
         <Footer />
       </main>
     </YearsExperienceProvider>
